@@ -3,6 +3,7 @@
 Pipeline data de bout en bout sur **Databricks** suivant l'architecture **Medallion** (Bronze / Silver / Gold) appliqué à un jeu de données e-commerce brésilien, avec un dashboard **Looker Studio** pour la visualisation des KPIs métiers.
 
 ---
+<img width="1148" height="463" alt="Screenshot 2026-03-12 at 01 38 39" src="https://github.com/user-attachments/assets/9c007ce0-9ddf-4738-a0fe-c77e60ae1ad9" />
 
 ## Aperçu du projet
 
