@@ -5,6 +5,10 @@ Pipeline data de bout en bout sur **Databricks** suivant l'architecture **Medall
 ---
 <img width="1148" height="463" alt="Screenshot 2026-03-12 at 01 38 39" src="https://github.com/user-attachments/assets/9c007ce0-9ddf-4738-a0fe-c77e60ae1ad9" />
 
+<img width="1440" height="900" alt="Screenshot 2026-03-09 at 16 00 35" src="https://github.com/user-attachments/assets/bb08c41f-8e02-4ae5-b03e-ac66d2e5ba14" />
+<img width="1440" height="900" alt="Screenshot 2026-03-09 at 15 58 55" src="https://github.com/user-attachments/assets/06d0f3cc-93d9-4183-bd6b-51620dea2bf2" />
+<img width="1440" height="900" alt="Screenshot 2026-03-09 at 15 57 53" src="https://github.com/user-attachments/assets/b10494b2-2cf2-4952-9d7c-5c9def133204" />
+
 ## Aperçu du projet
 
 Ce projet simule un pipeline de data engineering réel appliqué au dataset Olist (marketplace brésilienne).  
